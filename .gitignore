@@ -1,0 +1,7 @@
+Training/anaconda_projects/
+**/anaconda_projects/
+db/
+**/db/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
